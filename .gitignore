@@ -1,0 +1,80 @@
+# 🔒 Environment variables (VERY IMPORTANT)
+
+.env
+.env.*
+*.env
+
+# 🧠 API keys (OpenAI, etc.)
+
+secrets.json
+config.yaml
+
+# 📦 Python cache & compiled files
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# 🧪 Virtual environments
+
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# 📊 Jupyter Notebook checkpoints
+
+.ipynb_checkpoints/
+
+# 🗂️ Logs
+
+*.log
+logs/
+
+# 📁 Data files (optional - depends on project)
+
+data/
+*.csv
+*.db
+*.sqlite3
+
+# 📦 Build / distribution
+
+build/
+dist/
+*.egg-info/
+
+# 🧰 IDE files
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 🐍 Python packaging
+
+pip-wheel-metadata/
+
+# 🔍 Testing
+
+.coverage
+htmlcov/
+.pytest_cache/
+
+# 🧠 LangChain specific (optional)
+
+chroma/
+.faiss/
+vectorstores/
+index/
+
+# 🖼️ OS generated files
+
+.DS_Store
+Thumbs.db
+
+# 🔐 SSH keys (just in case)
+
+*.pem
+*.key
